@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router'
-import { ArrowRight, MapPin } from 'lucide-react'
+import { ArrowRight, Download, MapPin } from 'lucide-react'
 import portrait from '../assets/portrait-profil.webp'
 import { profile } from '../data/profile.js'
 
@@ -105,6 +105,9 @@ export function Hero() {
             <Link to="/parcours" viewTransition className="btn btn--ghost">
               Mon parcours
             </Link>
+            <a href={profile.cv.href} download className="btn btn--ghost btn--download" aria-label="Télécharger Mon CV (PDF)">
+              Mon CV <Download size={18} aria-hidden="true" />
+            </a>
           </div>
         </div>
 

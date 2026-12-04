@@ -153,6 +153,10 @@ main:focus {
   transform: translateX(4px);
 }
 
+.btn--download:hover svg {
+  transform: translateY(3px);
+}
+
 .btn:active {
   transform: translateY(1px);
 }

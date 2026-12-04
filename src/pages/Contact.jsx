@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowRight, Globe, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowRight, FileDown, Globe, Mail, MapPin, Phone } from 'lucide-react'
 import { PageHead } from '../components/PageHead.jsx'
 import { profile } from '../data/profile.js'
 
@@ -86,6 +86,12 @@ export function Contact() {
           <li>
             <Globe size={20} aria-hidden="true" />
             <a href={`https://${profile.website}`}>{profile.website}</a>
+          </li>
+          <li>
+            <FileDown size={20} aria-hidden="true" />
+            <a href={profile.cv.href} download>
+              Télécharger mon CV <span className="contact__meta">{profile.cv.size}</span>
+            </a>
           </li>
         </ul>
 

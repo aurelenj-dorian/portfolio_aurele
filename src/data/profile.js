@@ -58,6 +58,8 @@ export const profile = {
   phoneHref: 'tel:+237693713944',
   emails: ['aureledorian@gmail.com', 'aurelenj@gmail.com'],
   website: 'portfolio-aurele.vercel.app',
+  // Fichier servi depuis public/cv : remplacer le PDF suffit pour mettre le CV à jour.
+  cv: { href: '/cv/CV_NJEUHA_AURELE_DORIAN.pdf', size: 'PDF · 2 pages · 272 Ko' },
   socials: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/aurele-njeuha-408162409/' },
     { label: 'GitHub', href: 'https://github.com/aurelenj-dorian' },

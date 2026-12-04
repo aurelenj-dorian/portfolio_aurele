@@ -442,6 +442,13 @@
   color: var(--accent-ink);
 }
 
+.contact__meta {
+  margin-left: 8px;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--ink-3);
+}
+
 .contact__form {
   display: grid;
   gap: 18px;
