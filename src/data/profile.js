@@ -3,6 +3,18 @@
 // Relevées sur LinkedIn (Licences et certifications), liens de vérification directs.
 export const certifications = [
   {
+    title: 'Introduction to AI for Cybersecurity',
+    issuer: 'Johns Hopkins University',
+    date: 'Décembre 2026',
+    href: 'https://www.coursera.org/account/accomplishments/records/WSKD9C19W08Q',
+  },
+  {
+    title: 'Claude Academy : Claude 101',
+    issuer: 'Anthropic',
+    date: 'Novembre 2026',
+    href: 'https://academy.claude.com/verify/14c806710a1a8045ff1322045764c8c9',
+  },
+  {
     title: 'Introduction to Git',
     issuer: 'DataCamp',
     date: 'Novembre 2026',
